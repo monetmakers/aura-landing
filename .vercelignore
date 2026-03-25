@@ -1,0 +1,12 @@
+.git
+.gitignore
+README.md
+DEPLOYMENT_GUIDE.md
+AURA_LANDING_COMPLETE.md
+AURA_LANDING_QUICK_REFERENCE.md
+deploy-to-github.ps1
+deploy-vercel.sh
+node_modules
+.env
+.env.local
+.env.*.local
